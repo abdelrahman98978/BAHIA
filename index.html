@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BAHIA | متجر العناية بالبشرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="icon-sun" viewBox="0 0 24 24">
+      <path d="M12 4.75a.75.75 0 0 1 .75-.75h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 12 4.75Zm0 14a.75.75 0 0 1 .75-.75h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1-.75-.75Zm7.25-6a.75.75 0 0 1 .75-.75v-.5a.75.75 0 0 1-1.5 0v.5c0 .414.336.75.75.75ZM4.75 12a.75.75 0 0 1 .75-.75v-.5a.75.75 0 0 1-1.5 0v.5c0 .414.336.75.75.75Zm10.59-5.34a.75.75 0 0 1 1.06 0l.35.35a.75.75 0 1 1-1.06 1.06l-.35-.35a.75.75 0 0 1 0-1.06Zm-8.68 8.68a.75.75 0 0 1 1.06 0l.35.35a.75.75 0 1 1-1.06 1.06l-.35-.35a.75.75 0 0 1 0-1.06Zm10.09 1.41a.75.75 0 0 1 0-1.06l.35-.35a.75.75 0 1 1 1.06 1.06l-.35.35a.75.75 0 0 1-1.06 0Zm-8.68-8.68a.75.75 0 0 1 0-1.06l.35-.35a.75.75 0 1 1 1.06 1.06l-.35.35a.75.75 0 0 1-1.06 0ZM12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/>
+    </symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+    </symbol>
+    <symbol id="icon-megaphone" viewBox="0 0 24 24">
+      <path d="M3 10a3 3 0 0 0 3 3h2l9 4V3l-9 4H6a3 3 0 0 0-3 3Zm5 5v4h3l1-3-4-1Z"/>
+    </symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24">
+      <path d="M17 8V7a5 5 0 0 0-10 0v1H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2h-2Zm-8 0V7a3 3 0 0 1 6 0v1H9Zm3 5a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z"/>
+    </symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24">
+      <path d="M12 21.35 10.55 20.03C6 16.36 3 13.58 3 10.3 3 7.8 5 6 7.5 6c1.74 0 3.41.81 4.5 2.09C13.09 6.81 14.76 6 16.5 6 19 6 21 7.8 21 10.3c0 3.28-3 6.06-7.55 9.73L12 21.35Z"/>
+    </symbol>
+    <symbol id="icon-cart" viewBox="0 0 24 24">
+      <path d="M3 4h2l.5 2H21l-1.8 9.1A2 2 0 0 1 17.25 17H9.1l-.6 3H6l.7-3H5a2 2 0 0 1-2-1.6L2.3 6H3Zm5.2 9h8.8l1.2-6H5.1l1.2 6ZM7 20a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6.4 5 5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12 19 6.4 17.6 5 12 10.6 6.4 5Z"/>
+    </symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path d="M12 3a9 9 0 0 0-9 9 8.97 8.97 0 0 0 1.37 4.79L3 21l4.33-1.35A9 9 0 1 0 12 3Zm-3.34 6.4c.15-.35.32-.35.48-.35h.41c.14 0 .3.02.46.35.16.33.53 1.03.58 1.11.09.15.07.28-.04.43-.1.14-.23.33-.33.44-.16.18-.33.38-.14.66.19.28.85 1.4 2.07 1.9.77.33 1.07.29 1.45-.17.12-.16.65-.76.83-1 .2-.22.38-.19.62-.12.24.08 1.53.72 1.79.85.27.13.45.2.52.31.08.11.08.64-.15 1.25-.23.61-1.38 1.19-1.9 1.27-.46.08-1.05.11-1.73-.11a7.6 7.6 0 0 1-2.76-1.74 7.54 7.54 0 0 1-1.57-2.28c-.16-.32-.31-.87-.31-1.34 0-.47.3-.72.45-.86.15-.14.34-.35.39-.48Z"/>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Zm8 5L4 8v10h16V8l-8 3Z"/>
+    </symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24">
+      <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm6-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z"/>
+    </symbol>
+    <symbol id="icon-tiktok" viewBox="0 0 24 24">
+      <path d="M14 3h3c.3 1.8 1.5 3.3 3 4v3c-1.8-.1-3.5-.8-5-2v6.5a5.5 5.5 0 1 1-11 0A4.5 4.5 0 0 1 9.5 10h.5v3h-.5a2.5 2.5 0 1 0 2.5 2.5V3Z"/>
+    </symbol>
+    <symbol id="icon-snapchat" viewBox="0 0 24 24">
+      <path d="M12 3c3.3 0 6 2.7 6 6 0 2 .3 3.8 2 4.5-.7.8-2 1.2-3.3 1.4.4.6 1.3 1.2 2.3 1.4-.7.7-2.4 1.1-3.7 1.1-1.2 0-2.2-.3-3.3-.7-1.1.4-2.1.7-3.3.7-1.3 0-3-.4-3.7-1.1 1-.2 1.9-.8 2.3-1.4-1.3-.2-2.6-.6-3.3-1.4 1.7-.7 2-2.5 2-4.5 0-3.3 2.7-6 6-6Z"/>
+    </symbol>
+    <symbol id="icon-twitter" viewBox="0 0 24 24">
+      <path d="M21 7.5c-.7.3-1.4.5-2.2.6.8-.5 1.3-1.2 1.6-2-.7.4-1.5.7-2.3.9C17.5 6.3 16.6 6 15.6 6c-2 0-3.6 1.7-3.6 3.6 0 .3 0 .6.1.9-3-.1-5.7-1.6-7.5-3.9-.3.5-.5 1.1-.5 1.8 0 1.2.6 2.2 1.6 2.9-.6 0-1.1-.2-1.6-.4v.1c0 1.7 1.2 3.1 2.8 3.4-.3.1-.6.1-.9.1-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3 2.2-1.1.9-2.5 1.4-4 1.4H3c1.4.9 3.1 1.5 4.9 1.5 6 0 9.3-5 9.3-9.3v-.4c.6-.4 1.2-1 1.8-1.6Z"/>
+    </symbol>
+    <symbol id="icon-facebook" viewBox="0 0 24 24">
+      <path d="M13.5 9H16V6h-2.5c-1.7 0-3 1.4-3 3v2H9v3h1.5v6h3v-6H16v-3h-2.5V9Z"/>
+    </symbol>
+    <symbol id="icon-youtube" viewBox="0 0 24 24">
+      <path d="M22 12c0-2.2-.3-3.7-.7-4.5-.4-.8-1-1.4-1.8-1.8C17.9 5.2 12 5.2 12 5.2s-5.9 0-7.5.5c-.8.4-1.4 1-1.8 1.8C2.3 8.3 2 9.8 2 12s.3 3.7.7 4.5c.4.8 1 1.4 1.8 1.8 1.6.5 7.5.5 7.5.5s5.9 0 7.5-.5c.8-.4 1.4-1 1.8-1.8.4-.8.7-2.3.7-4.5ZM10 15.5V8.5l6 3.5-6 3.5Z"/>
+    </symbol>
+  </svg>
+  <header class="header">
+    <div class="container header-top">
+      <div class="brand">BAHIA</div>
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="ابحثي عن منتج...">
+      </div>
+      <div class="actions">
+        <select id="langSelect" class="select">
+          <option value="ar">العربية</option>
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+        </select>
+        <button id="themeBtn" class="icon-btn" aria-label="تبديل الوضع">
+          <svg id="themeIcon" class="icon"><use id="themeIconUse" href="#icon-sun"></use></svg>
+          <span id="themeLabel">وضع النهار</span>
+        </button>
+        <a href="login.html" class="icon-btn" aria-label="تسجيل الدخول">
+          <svg class="icon"><use href="#icon-lock"></use></svg>
+          <span>تسجيل الدخول</span>
+        </a>
+        <button id="favBtn" class="icon-btn" aria-label="المفضلة">
+          <svg class="icon"><use href="#icon-heart"></use></svg>
+          <span id="favCount" class="badge">0</span>
+        </button>
+        <button id="cartBtn" class="icon-btn" aria-label="السلة">
+          <svg class="icon"><use href="#icon-cart"></use></svg>
+          <span id="cartCount" class="badge">0</span>
+        </button>
+      </div>
+    </div>
+    <div id="promoBar" class="promo-bar" aria-label="عروض">
+      <div class="container">
+        <svg class="icon"><use href="#icon-megaphone"></use></svg>
+        <div class="promo-marquee"><span id="promoText">عروض وخصومات بمناسبة العام الجديد</span></div>
+      </div>
+    </div>
+    <nav class="container categories">
+      <button class="cat-btn active" data-cat="all">الكل</button>
+      <button class="cat-btn" data-cat="منظفات">منظفات</button>
+      <button class="cat-btn" data-cat="تونر">تونر</button>
+      <button class="cat-btn" data-cat="سيروم">سيروم</button>
+      <button class="cat-btn" data-cat="مرطبات">مرطبات</button>
+      <button class="cat-btn" data-cat="واقي شمس">واقي شمس</button>
+      <button class="cat-btn" data-cat="أقنعة">أقنعة</button>
+      <button class="cat-btn" data-cat="أجهزة">أجهزة</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <h1 id="heroTitle">ســر العناية اليومية لبشرتك</h1>
+        <p id="heroSubtitle">عناية متكاملة بمنتجات أصلية 100%</p>
+        <div class="hero-actions">
+          <a id="ctaShopNow" href="#trend" class="btn primary">تسوّقي الآن</a>
+          <a id="ctaViewOffers" href="#bestsellers" class="btn ghost">تصفح العروض</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="trend" class="container section">
+      <div class="section-head">
+        <h2 id="trendTitle">المنتجات الترند</h2>
+        <a id="viewAll1" class="link" href="#all">عرض الكل</a>
+      </div>
+      <div id="trendGrid" class="grid"></div>
+    </section>
+
+    <section id="bestsellers" class="container section">
+      <div class="section-head">
+        <h2 id="bestTitle">الأكثر مبيعاً</h2>
+        <a id="viewAll2" class="link" href="#all">عرض الكل</a>
+      </div>
+      <div id="bestGrid" class="grid"></div>
+    </section>
+
+    <section id="newArrivals" class="container section">
+      <div class="section-head">
+        <h2 id="newTitle">وصل حديثاً</h2>
+        <a id="viewAll3" class="link" href="#all">تسوّق الآن</a>
+      </div>
+      <div id="newGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <aside id="cartDrawer" class="drawer">
+    <div class="drawer-header">
+      <h3 id="cartTitle">سلة التسوق</h3>
+      <button id="closeCart" class="icon-btn"><svg class="icon"><use href="#icon-close"></use></svg></button>
+    </div>
+    <div id="cartItems" class="drawer-body"></div>
+    <div class="drawer-footer">
+      <div class="total">
+        <span id="totalLabel">الإجمالي</span>
+        <strong id="cartTotal">0 ر.س</strong>
+      </div>
+      <div class="total" id="discountRow" style="display:none">
+        <span id="discountLabel">الخصم</span>
+        <strong id="discountAmount">0 ر.س</strong>
+      </div>
+      <div class="coupon-row">
+        <input id="couponInput" type="text" placeholder="أدخلي كود الخصم" class="input">
+        <button id="applyCouponBtn" class="btn">تطبيق</button>
+        <small id="couponMsg" class="muted"></small>
+      </div>
+      <div class="pay-methods">
+        <span id="paymentMethodsLabel" class="pay-label">وسائل الدفع</span>
+        <div class="pay-icons">
+          <div class="pm pm-visa">Visa</div>
+          <div class="pm pm-mastercard">Mastercard</div>
+          <div class="pm pm-applepay">Apple Pay</div>
+          <div class="pm pm-mada">Mada</div>
+        </div>
+      </div>
+      <button id="checkoutBtn" class="btn primary full">إتمام الطلب</button>
+    </div>
+  </aside>
+
+  <aside id="adminPanel" class="drawer left">
+    <div class="drawer-header">
+      <h3>لوحة التحكم</h3>
+      <button id="closeAdmin" class="icon-btn"><svg class="icon"><use href="#icon-close"></use></svg></button>
+    </div>
+    <div class="drawer-body">
+      <form id="prodForm" class="form">
+        <input id="pfId" type="hidden">
+        <div class="form-row">
+          <input id="pfTitle" type="text" placeholder="اسم المنتج" required>
+          <input id="pfBrand" type="text" placeholder="العلامة" required>
+        </div>
+        <div class="form-row">
+          <input id="pfPrice" type="number" min="0" step="0.01" placeholder="السعر" required>
+          <select id="pfCategory" required>
+            <option value="منظفات">منظفات</option>
+            <option value="تونر">تونر</option>
+            <option value="سيروم">سيروم</option>
+            <option value="مرطبات">مرطبات</option>
+            <option value="واقي شمس">واقي شمس</option>
+            <option value="أقنعة">أقنعة</option>
+            <option value="أجهزة">أجهزة</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <input id="pfImage" type="text" placeholder="رابط الصورة أو اتركيه فارغاً">
+        </div>
+        <div class="form-row">
+          <label><input id="pfTagTrend" type="checkbox"> ترند</label>
+          <label><input id="pfTagBest" type="checkbox"> الأكثر مبيعاً</label>
+          <label><input id="pfTagNew" type="checkbox"> وصل حديثاً</label>
+        </div>
+        <div class="form-row">
+          <button class="btn primary" type="submit">حفظ المنتج</button>
+          <button id="resetDefaultsBtn" type="button" class="btn">استعادة الافتراضي</button>
+        </div>
+      </form>
+      <div id="adminList" class="grid"></div>
+      <hr style="border-color:#273043">
+      <div class="form">
+        <h4>روابط التواصل والبريد</h4>
+        <div class="form-row">
+          <input id="pfWhatsapp" type="text" placeholder="رقم واتساب بدون +">
+          <input id="pfEmail" type="email" placeholder="البريد">
+        </div>
+        <div class="form-row">
+          <input id="pfInstagram" type="url" placeholder="رابط Instagram">
+          <input id="pfTikTok" type="url" placeholder="رابط TikTok">
+        </div>
+        <div class="form-row">
+          <input id="pfSnapchat" type="url" placeholder="رابط Snapchat">
+          <input id="pfTwitter" type="url" placeholder="رابط Twitter/X">
+        </div>
+        <div class="form-row">
+          <input id="pfFacebook" type="url" placeholder="رابط Facebook">
+          <input id="pfYouTube" type="url" placeholder="رابط YouTube">
+        </div>
+        <div class="form-row">
+          <button id="saveSocialBtn" class="btn primary" type="button">حفظ الروابط</button>
+        </div>
+      </div>
+      <hr style="border-color:var(--border)">
+      <div class="form">
+        <h4>العروض والكوبونات</h4>
+        <div class="form-row">
+          <input id="pfPromoText" type="text" placeholder="نص الشريط المتحرك للعروض">
+          <button id="savePromoBtn" class="btn primary" type="button">حفظ الشريط</button>
+        </div>
+        <div class="form-row">
+          <label><input id="pfPromoActive" type="checkbox" checked> تفعيل الشريط</label>
+          <input id="pfPromoSpeed" type="number" min="4" max="60" step="1" placeholder="سرعة الحركة (ثواني)">
+        </div>
+        <div class="form-row">
+          <input id="pfCouponCode" type="text" placeholder="كود الخصم (مثل BAHIA10)">
+          <select id="pfCouponType">
+            <option value="percent">خصم نسبة %</option>
+            <option value="fixed">خصم ثابت</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <input id="pfCouponValue" type="number" min="0" step="0.01" placeholder="القيمة">
+          <label><input id="pfCouponActive" type="checkbox" checked> فعال</label>
+        </div>
+        <div class="form-row">
+          <button id="addCouponBtn" class="btn primary" type="button">إضافة كوبون</button>
+        </div>
+        <div id="couponList" class="grid"></div>
+      </div>
+    </div>
+  </aside>
+
+  <div id="overlay" class="overlay"></div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="foot-col">
+        <div class="brand">BAHIA</div>
+        <p id="brandTagline">أفضل ماركات العناية بالبشرة بين يديك</p>
+        <p>BAHIA متجر متخصص في بيع مستحضرات التجميل والعناية يقدم مجموعة متنوعة من المنتجات عالية الجودة.</p>
+        <p><a id="contactEmail" href="mailto:wdahta999@gmail.com">wdahta999@gmail.com</a></p>
+        <p><a id="contactPhone" href="https://wa.me/966548323338">+966548323338</a></p>
+      </div>
+      <div class="foot-col">
+        <h4 id="footerQuickLinks">روابط تهمك</h4>
+        <ul>
+          <li><a href="#">سياسة الخصوصية</a></li>
+          <li><a href="#">الشروط والأحكام</a></li>
+          <li><a href="#">مبيعات الجملة</a></li>
+          <li><a href="#">الدعم وخدمة العملاء</a></li>
+          <li><a href="#">الدفع والشحن</a></li>
+          <li><a href="#">المدونة</a></li>
+          <li><a href="#">تسويق بالعمولة</a></li>
+          <li><a href="#">شهادة توثيق التجارة الإكترونية لدى المركز السعودي للأعمال</a></li>
+          <li><a href="#">اهتمامنا بك</a></li>
+          <li><a href="#">تقديم الشكوى</a></li>
+          <li><a href="#">سياسة الاستبدال والاسترجاع والإلغاء</a></li>
+          <li><a href="#">سياسة شركات الشحن</a></li>
+          <li><a href="#">الأسئلة الشائعة</a></li>
+          <li><a href="#">جميع المنتجات أصلية 100%</a></li>
+          <li><a href="#">استشارة عناية</a></li>
+          <li><a href="#">ماهي تساتر العطور ؟</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 id="footTrustTitle">ثقة وجودة</h4>
+        <ul>
+          <li id="trustItem1">منتجات أصلية 100%</li>
+          <li id="trustItem2">دفع آمن</li>
+          <li id="trustItem3">توصيل سريع</li>
+        </ul>
+        <div id="socialIcons" class="social"></div>
+      </div>
+    </div>
+    <div class="container foot-bottom">
+      <small>© 2025 BAHIA</small>
+    </div>
+  </footer>
+
+  <a id="whatsappFloat" class="wa-float" href="https://wa.me/966548323338" target="_blank" rel="noopener" aria-label="واتساب">
+    <svg class="icon"><use href="#icon-whatsapp"></use></svg>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>

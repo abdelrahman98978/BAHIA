@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تسجيل الدخول | BAHIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-top">
+      <div class="brand">BAHIA</div>
+      <div></div>
+      <div class="actions">
+        <select id="langSelectLogin" class="select">
+          <option value="ar">العربية</option>
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+        </select>
+        <a href="index.html" class="icon-btn"><span class="icon">🏠</span><span>الرئيسية</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="login-wrap">
+      <h1 id="loginTitle">تسجيل الدخول</h1>
+      <p id="loginSubtitle" class="muted">اختاري موفر الدخول</p>
+      <div class="provider-grid">
+        <button class="provider-btn google" data-provider="google" id="btnGoogle">الدخول عبر Google</button>
+        <button class="provider-btn apple" data-provider="apple" id="btnApple">الدخول عبر Apple</button>
+        <button class="provider-btn fb" data-provider="facebook" id="btnFacebook">الدخول عبر Facebook</button>
+        <button class="provider-btn x" data-provider="twitter" id="btnTwitter">الدخول عبر X</button>
+        <button class="provider-btn ig" data-provider="instagram" id="btnInstagram">الدخول عبر Instagram</button>
+      </div>
+      <div class="form" id="setPanel" style="display:none">
+        <h4 id="setTitle">تعيين كلمة مرور الإدارة</h4>
+        <div class="form-row">
+          <input id="setPass1" type="password" placeholder="كلمة المرور الجديدة" minlength="6">
+          <input id="setPass2" type="password" placeholder="تأكيد كلمة المرور" minlength="6">
+        </div>
+        <div class="form-row">
+          <button id="saveAdminPass" class="btn primary" type="button">حفظ كلمة المرور</button>
+        </div>
+      </div>
+      <div class="form" id="verifyPanel" style="display:none">
+        <h4 id="verifyTitle">أدخلي كلمة مرور الإدارة</h4>
+        <div class="form-row">
+          <input id="verifyPass" type="password" placeholder="كلمة المرور" minlength="6">
+        </div>
+        <div class="form-row">
+          <button id="checkAdminPass" class="btn primary" type="button">تحقق</button>
+        </div>
+      </div>
+      <div class="login-actions">
+        <button id="adminAccess" class="btn primary" disabled>دخول الإدارة</button>
+        <a id="continueShopping" href="index.html" class="btn">متابعة للتسوق</a>
+      </div>
+      <div class="social">
+        <a href="https://wa.me/966548323338" target="_blank" rel="noopener" title="WhatsApp">W</a>
+        <a href="mailto:wdahta999@gmail.com" title="Email">@</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const LS_USER = 'bahia_user'
+    const LS_OPEN_ADMIN = 'bahia_open_admin'
+    const LS_ADMIN_HASH = 'bahia_admin_hash'
+    const LS_LANG = 'bahia_lang'
+    const adminBtn = document.getElementById('adminAccess')
+    const setPanel = document.getElementById('setPanel')
+    const verifyPanel = document.getElementById('verifyPanel')
+    const setPass1 = document.getElementById('setPass1')
+    const setPass2 = document.getElementById('setPass2')
+    const saveAdminPass = document.getElementById('saveAdminPass')
+    const verifyPass = document.getElementById('verifyPass')
+    const checkAdminPass = document.getElementById('checkAdminPass')
+    const langSelectLogin = document.getElementById('langSelectLogin')
+    const i18n = {
+      ar: {
+        loginTitle: 'تسجيل الدخول',
+        loginSubtitle: 'اختاري موفر الدخول',
+        btnGoogle: 'الدخول عبر Google',
+        btnApple: 'الدخول عبر Apple',
+        btnFacebook: 'الدخول عبر Facebook',
+        btnTwitter: 'الدخول عبر X',
+        btnInstagram: 'الدخول عبر Instagram',
+        setTitle: 'تعيين كلمة مرور الإدارة',
+        verifyTitle: 'أدخلي كلمة مرور الإدارة',
+        saveAdminPass: 'حفظ كلمة المرور',
+        checkAdminPass: 'تحقق',
+        adminAccess: 'دخول الإدارة',
+        continueShopping: 'متابعة للتسوق'
+      },
+      en: {
+        loginTitle: 'Sign In',
+        loginSubtitle: 'Choose a provider',
+        btnGoogle: 'Sign in with Google',
+        btnApple: 'Sign in with Apple',
+        btnFacebook: 'Sign in with Facebook',
+        btnTwitter: 'Sign in with X',
+        btnInstagram: 'Sign in with Instagram',
+        setTitle: 'Set Admin Password',
+        verifyTitle: 'Enter Admin Password',
+        saveAdminPass: 'Save Password',
+        checkAdminPass: 'Verify',
+        adminAccess: 'Admin Access',
+        continueShopping: 'Continue Shopping'
+      },
+      fr: {
+        loginTitle: 'Connexion',
+        loginSubtitle: 'Choisissez un fournisseur',
+        btnGoogle: 'Se connecter avec Google',
+        btnApple: 'Se connecter avec Apple',
+        btnFacebook: 'Se connecter avec Facebook',
+        btnTwitter: 'Se connecter avec X',
+        btnInstagram: 'Se connecter avec Instagram',
+        setTitle: 'Définir le mot de passe admin',
+        verifyTitle: 'Entrez le mot de passe admin',
+        saveAdminPass: 'Enregistrer le mot de passe',
+        checkAdminPass: 'Vérifier',
+        adminAccess: 'Accès admin',
+        continueShopping: 'Continuer vos achats'
+      }
+    }
+    function t(k) {
+      const lang = localStorage.getItem(LS_LANG) || 'ar'
+      const dict = i18n[lang] || i18n.ar
+      return dict[k] || k
+    }
+    function applyTranslations() {
+      document.documentElement.lang = localStorage.getItem(LS_LANG) || 'ar'
+      document.documentElement.dir = (localStorage.getItem(LS_LANG) || 'ar') === 'ar' ? 'rtl' : 'ltr'
+      const setText = (id, key) => { const e = document.getElementById(id); if (e) e.textContent = t(key) }
+      setText('loginTitle','loginTitle')
+      setText('loginSubtitle','loginSubtitle')
+      setText('btnGoogle','btnGoogle')
+      setText('btnApple','btnApple')
+      setText('btnFacebook','btnFacebook')
+      setText('btnTwitter','btnTwitter')
+      setText('btnInstagram','btnInstagram')
+      setText('setTitle','setTitle')
+      setText('verifyTitle','verifyTitle')
+      setText('saveAdminPass','saveAdminPass')
+      setText('checkAdminPass','checkAdminPass')
+      setText('adminAccess','adminAccess')
+      setText('continueShopping','continueShopping')
+    }
+    let user = null
+    let providerSelected = false
+    try { user = JSON.parse(localStorage.getItem(LS_USER) || 'null') } catch(e) {}
+    function setUser(provider) {
+      const u = { provider, isAdmin: false, ts: Date.now() }
+      localStorage.setItem(LS_USER, JSON.stringify(u))
+      providerSelected = true
+    }
+    function toHex(buffer) {
+      const bytes = new Uint8Array(buffer)
+      let hex = ''
+      for (let i = 0; i < bytes.length; i++) hex += ('00' + bytes[i].toString(16)).slice(-2)
+      return hex
+    }
+    async function sha256(s) {
+      const enc = new TextEncoder()
+      const buf = await crypto.subtle.digest('SHA-256', enc.encode(s))
+      return toHex(buf)
+    }
+    function showPanels() {
+      const has = !!localStorage.getItem(LS_ADMIN_HASH)
+      setPanel.style.display = has ? 'none' : 'grid'
+      verifyPanel.style.display = has ? 'grid' : 'none'
+    }
+    async function savePass() {
+      const p1 = setPass1.value.trim()
+      const p2 = setPass2.value.trim()
+      if (p1.length < 6 || p1 !== p2) return alert('تحققي من كلمة المرور والتأكيد، الحد الأدنى 6 أحرف')
+      const h = await sha256(p1)
+      localStorage.setItem(LS_ADMIN_HASH, h)
+      markAdmin()
+      showPanels()
+      alert('تم تعيين كلمة مرور الإدارة')
+    }
+    async function checkPass() {
+      const p = verifyPass.value.trim()
+      if (p.length < 6) return alert('كلمة المرور قصيرة')
+      const h = await sha256(p)
+      const stored = localStorage.getItem(LS_ADMIN_HASH)
+      if (h === stored) {
+        markAdmin()
+        adminBtn.disabled = false
+        alert('تم التحقق بنجاح')
+      } else {
+        alert('كلمة المرور غير صحيحة')
+      }
+    }
+    function markAdmin() {
+      let u = null
+      try { u = JSON.parse(localStorage.getItem(LS_USER) || 'null') } catch(e) {}
+      if (!u) u = { provider: providerSelected ? 'custom' : 'password', isAdmin: true, ts: Date.now() }
+      u.isAdmin = true
+      localStorage.setItem(LS_USER, JSON.stringify(u))
+      adminBtn.disabled = !providerSelected
+    }
+    document.querySelectorAll('[data-provider]').forEach(btn => {
+      btn.addEventListener('click', () => setUser(btn.dataset.provider))
+    })
+    langSelectLogin.value = localStorage.getItem(LS_LANG) || 'ar'
+    langSelectLogin.addEventListener('change', () => {
+      localStorage.setItem(LS_LANG, langSelectLogin.value)
+      applyTranslations()
+    })
+    saveAdminPass.addEventListener('click', () => { savePass() })
+    checkAdminPass.addEventListener('click', () => { checkPass() })
+    adminBtn.addEventListener('click', () => {
+      localStorage.setItem(LS_OPEN_ADMIN, '1')
+      location.href = 'index.html'
+    })
+    showPanels()
+    if (user && user.isAdmin) adminBtn.disabled = !providerSelected
+    applyTranslations()
+  </script>
+</body>
+</html>
